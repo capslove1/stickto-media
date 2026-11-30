@@ -2393,13 +2393,23 @@
       "id": "2026-11-30-0830-daily",
       "type": "text",
       "date": "2026-11-30",
-      "status": "approved",
+      "status": "posted",
       "threads": {
         "time": "08:39",
         "text": "가습기 물통은 왜 꼭 자기 전에 비어 있을까.\n불 다 끄고 누웠는데 '삐' 소리 나면 다시 일어나야 해.\n물통 들고 화장실 갔다 오면 잠이 반은 달아나 있고.\n낮에 채워 두면 되는 걸 알면서도 매번 밤에 생각나.\n가습기 있는 집은 다 이 순간 알 거야.\n#대구인테리어필름"
       },
       "note": "2026-11-14 스레드 예약글 채워 넣기 스레드에서 추가 (11/30~12/12)",
-      "result": {}
+      "result": {
+        "threads": {
+          "id": "17937739305146754",
+          "permalink": "https://www.threads.com/@stickto_film/post/DgWUWP7lPaU",
+          "at": "2026-11-30T02:20:34.979Z",
+          "verify": {
+            "ok": true,
+            "at": "2026-11-30T02:20:35.132Z"
+          }
+        }
+      }
     },
     {
       "id": "2026-11-30-2100-daily",
@@ -2902,7 +2912,7 @@
       "id": "2026-11-30-H020",
       "date": "2026-11-30",
       "site": "H020",
-      "status": "approved",
+      "status": "posted",
       "type": "photo",
       "instagram": {
         "date": "2026-11-20",
@@ -2943,6 +2953,15 @@
           "verify": {
             "ok": true,
             "at": "2026-11-20T10:55:50.165Z"
+          }
+        },
+        "threads": {
+          "id": "18140456020778685",
+          "permalink": "https://www.threads.com/@stickto_film/post/DgWZnn8lKwy",
+          "at": "2026-11-30T03:06:40.360Z",
+          "verify": {
+            "ok": true,
+            "at": "2026-11-30T03:06:40.515Z"
           }
         }
       }
