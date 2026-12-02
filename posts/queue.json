@@ -2481,13 +2481,23 @@
       "id": "2026-12-02-0830-daily",
       "type": "text",
       "date": "2026-12-02",
-      "status": "approved",
+      "status": "posted",
       "threads": {
         "time": "08:32",
         "text": "집에 의자 하나는 꼭 옷걸이가 돼.\n한 번 입은 옷, 빨기엔 아깝고 넣기엔 애매한 옷이 거기 쌓여.\n처음엔 겉옷 하나였는데 어느새 의자가 안 보여.\n앉으려면 옷부터 옮겨야 하는 의자.\n정리하겠다고 마음먹어도 다음 날이면 또 한 벌이 올라가 있어.\n그 의자 없는 집 있으면 손 들어 봐.\n#대구인테리어필름"
       },
       "note": "2026-11-14 스레드 예약글 채워 넣기 스레드에서 추가 (11/30~12/12)",
-      "result": {}
+      "result": {
+        "threads": {
+          "id": "18087754334527682",
+          "permalink": "https://www.threads.com/@stickto_film/post/DgbfCltDh8q",
+          "at": "2026-12-02T02:30:19.539Z",
+          "verify": {
+            "ok": true,
+            "at": "2026-12-02T02:30:19.607Z"
+          }
+        }
+      }
     },
     {
       "id": "2026-12-02-2100-daily",
@@ -3000,7 +3010,7 @@
       "id": "2026-12-02-H027",
       "date": "2026-12-02",
       "site": "H027",
-      "status": "approved",
+      "status": "posted",
       "type": "photo",
       "instagram": {
         "date": "2026-11-23",
@@ -3041,6 +3051,15 @@
           "verify": {
             "ok": true,
             "at": "2026-11-23T10:55:59.698Z"
+          }
+        },
+        "threads": {
+          "id": "18146670928525411",
+          "permalink": "https://www.threads.com/@stickto_film/post/DgbheR1jtd8",
+          "at": "2026-12-02T02:51:30.733Z",
+          "verify": {
+            "ok": true,
+            "at": "2026-12-02T02:51:31.391Z"
           }
         }
       }

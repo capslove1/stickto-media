@@ -213,8 +213,16 @@
         "대구인테리어필름",
         "시지"
       ],
-      "status": "approved",
-      "result": {},
+      "status": "posted",
+      "result": {
+        "postId": "3201755966202153781",
+        "url": "https://stickto-film.blogspot.com/2026/12/blog-post.html",
+        "at": "2026-12-02T02:30:01.214Z",
+        "verify": {
+          "ok": true,
+          "at": "2026-12-02T02:30:01.351Z"
+        }
+      },
       "site": "H012"
     },
     {
@@ -341,6 +349,19 @@
       "naverTitle": "대구 중구 방문·문틀 시트지｜문짝 떼고 샌딩부터, 욕실 문틀·수납장 문까지 한 톤으로",
       "naverDate": "2026-12-01 10:30",
       "date": "2026-12-04",
+      "time": "11:30",
+      "title": "",
+      "file": "",
+      "labels": [],
+      "status": "new",
+      "result": {}
+    },
+    {
+      "id": "224499057897",
+      "naverUrl": "https://blog.naver.com/stickto_film/224499057897",
+      "naverTitle": "필름 시공 현장 끝나고 진짜 남는 돈 계산법｜내 일당 빼고 순이익 따지는 순서",
+      "naverDate": "2026-12-02 10:00",
+      "date": "2026-12-05",
       "time": "11:30",
       "title": "",
       "file": "",
