@@ -241,8 +241,16 @@
         "대구인테리어필름",
         "집전체시트지"
       ],
-      "status": "approved",
-      "result": {},
+      "status": "posted",
+      "result": {
+        "postId": "8300247473161784607",
+        "url": "https://stickto-film.blogspot.com/2026/12/blog-post_08.html",
+        "at": "2026-12-09T02:30:00.991Z",
+        "verify": {
+          "ok": true,
+          "at": "2026-12-09T02:30:01.101Z"
+        }
+      },
       "site": "H074"
     },
     {
