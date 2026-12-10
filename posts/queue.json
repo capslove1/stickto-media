@@ -3266,7 +3266,7 @@
       "id": "2026-12-10-H019",
       "date": "2026-12-10",
       "site": "H019",
-      "status": "approved",
+      "status": "posted",
       "type": "photo",
       "instagram": {
         "date": "2026-11-27",
@@ -3309,6 +3309,15 @@
           "verify": {
             "ok": true,
             "at": "2026-11-27T10:56:06.559Z"
+          }
+        },
+        "threads": {
+          "id": "18086802959714093",
+          "permalink": "https://www.threads.com/@stickto_film/post/DgwIyg-GzSB",
+          "at": "2026-12-10T02:59:51.606Z",
+          "verify": {
+            "ok": true,
+            "at": "2026-12-10T02:59:51.791Z"
           }
         }
       }
