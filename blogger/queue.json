@@ -268,8 +268,16 @@
         "상업공간",
         "대구인테리어필름"
       ],
-      "status": "approved",
-      "result": {},
+      "status": "posted",
+      "result": {
+        "postId": "5883173619064910499",
+        "url": "https://stickto-film.blogspot.com/2026/12/blog-post_15.html",
+        "at": "2026-12-16T02:30:01.369Z",
+        "verify": {
+          "ok": true,
+          "at": "2026-12-16T02:30:01.544Z"
+        }
+      },
       "site": "H241"
     },
     {
@@ -409,6 +417,19 @@
       "naverTitle": "겨울에도 시트지 시공해도 될까? 추운 날 싱크대·방문 시트지 시공 전에 알아 둘 것",
       "naverDate": "2026-12-14 18:42",
       "date": "2026-12-17",
+      "time": "11:30",
+      "title": "",
+      "file": "",
+      "labels": [],
+      "status": "new",
+      "result": {}
+    },
+    {
+      "id": "224515972670",
+      "naverUrl": "https://blog.naver.com/stickto_film/224515972670",
+      "naverTitle": "붙박이장 시트지 가격, 어떻게 정해질까? 짝 수에 따라 달라지는 붙박이장 시트지 비용",
+      "naverDate": "2026-12-16 10:50",
+      "date": "2026-12-19",
       "time": "11:30",
       "title": "",
       "file": "",

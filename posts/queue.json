@@ -3573,13 +3573,23 @@
       "id": "2026-12-16-0830-daily",
       "type": "text",
       "date": "2026-12-16",
-      "status": "approved",
+      "status": "posted",
       "threads": {
         "time": "08:28",
         "text": "새 달력 받으면 어디에 걸지부터 고민이야.\n냉장고에 붙이면 보긴 잘 보는데 금방 이것저것 덮이고.\n벽에 걸자니 못 박을 자리가 마땅치 않아서 한참 들고 서 있어.\n결국 책상 위에 세워 두고 한 장도 안 넘기는 달도 있어.\n달력 어디 두는지 집마다 다 다르더라.\n#대구인테리어필름"
       },
       "note": "2026-11-28 주말 자료 준비에서 추가 (12/14~12/19)",
-      "result": {}
+      "result": {
+        "threads": {
+          "id": "18124801522954423",
+          "permalink": "https://www.threads.com/@stickto_film/post/Dg_iK48kWtW",
+          "at": "2026-12-16T02:30:16.060Z",
+          "verify": {
+            "ok": true,
+            "at": "2026-12-16T02:30:16.434Z"
+          }
+        }
+      }
     },
     {
       "id": "2026-12-16-2100-daily",
@@ -3669,7 +3679,7 @@
       "id": "2026-12-16-H247",
       "date": "2026-12-16",
       "site": "H247",
-      "status": "approved",
+      "status": "posted",
       "type": "photo",
       "instagram": {
         "date": "2026-12-07",
@@ -3710,6 +3720,15 @@
           "verify": {
             "ok": true,
             "at": "2026-12-07T10:56:05.306Z"
+          }
+        },
+        "threads": {
+          "id": "18136767532815046",
+          "permalink": "https://www.threads.com/@stickto_film/post/Dg_nQKuEZ7B",
+          "at": "2026-12-16T03:14:35.011Z",
+          "verify": {
+            "ok": true,
+            "at": "2026-12-16T03:14:35.358Z"
           }
         }
       }
