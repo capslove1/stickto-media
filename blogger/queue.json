@@ -325,13 +325,19 @@
       "naverUrl": "https://blog.naver.com/stickto_film/224487293391",
       "naverTitle": "시트지 시공 전에 뭘 준비해야 할까? 싱크대·방문 시트지 시공 전 짐, 손잡이, 반려동물 체크",
       "naverDate": "2026-11-22 19:34",
-      "date": "2026-11-25",
+      "date": "2027-01-20",
       "time": "11:30",
-      "title": "",
-      "file": "",
-      "labels": [],
-      "status": "new",
-      "result": {}
+      "title": "시트지 시공 전에 뭘 준비해야 할까? 싱크대·방문 시트지 시공 전 짐, 손잡이, 반려동물 체크",
+      "file": "blogger/posts/224487293391.html",
+      "labels": [
+        "싱크대시트지",
+        "방문시트지",
+        "시공전준비",
+        "대구인테리어필름"
+      ],
+      "status": "approved",
+      "result": {},
+      "site": "QA"
     },
     {
       "id": "224487283029",
@@ -357,13 +363,19 @@
       "naverUrl": "https://blog.naver.com/stickto_film/224487291301",
       "naverTitle": "방문 시트지 시공, 집에 살면서 할 수 있을까? 하루 몇 개까지 되고 바로 문 닫아도 되는지",
       "naverDate": "2026-11-26 10:20",
-      "date": "2026-11-30",
+      "date": "2027-01-27",
       "time": "11:30",
-      "title": "",
-      "file": "",
-      "labels": [],
-      "status": "new",
-      "result": {}
+      "title": "방문 시트지 시공, 집에 살면서 할 수 있을까? 하루 몇 개까지 되고 바로 문 닫아도 되는지",
+      "file": "blogger/posts/224487291301.html",
+      "labels": [
+        "방문시트지",
+        "방문필름",
+        "살면서시공",
+        "대구인테리어필름"
+      ],
+      "status": "approved",
+      "result": {},
+      "site": "QA"
     },
     {
       "id": "224499056459",
