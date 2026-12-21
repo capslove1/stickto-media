@@ -4136,7 +4136,7 @@
       "id": "2026-12-21-H076",
       "date": "2026-12-21",
       "site": "H076",
-      "status": "approved",
+      "status": "partial",
       "type": "photo",
       "instagram": {
         "date": "2026-12-21",
@@ -4148,7 +4148,22 @@
         "time": "19:55"
       },
       "note": "2026-12-12 주말 자료 준비에서 추가 (직접 현장, 인스타 처음, 간판·광고판 없는 사진, 촬영 정보 지운 사본)",
-      "result": {}
+      "result": {
+        "instagram": {
+          "error": "알 수 없는 에러예요. 아래 상세 메시지를 확인해 주세요. Media ID is not available (code 9007, subcode 2207027)",
+          "at": "2026-12-21T10:55:17.398Z"
+        },
+        "facebook": {
+          "id": "1290805454119001_122131965681462740",
+          "permalink": "https://www.facebook.com/122118972933462740/posts/122131965681462740",
+          "at": "2026-12-21T10:55:24.367Z",
+          "verify": {
+            "ok": true,
+            "at": "2026-12-21T10:55:24.795Z"
+          }
+        }
+      },
+      "notified": true
     },
     {
       "id": "2026-12-28-0830-daily",
