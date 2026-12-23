@@ -114,9 +114,23 @@ async function postInstagram(images, caption) {
     ({ id: creationId } = await ig("POST", `${IG_USER_ID}/media`, { media_type: "CAROUSEL", children: children.join(","), caption }));
   }
   await waitFinished(ig, creationId, "status_code", "인스타그램");
-  const { id } = await ig("POST", `${IG_USER_ID}/media_publish`, { creation_id: creationId });
-  const { permalink } = await ig("GET", id, { fields: "permalink" });
+  const { id } = await retryMediaNotReady(() => ig("POST", `${IG_USER_ID}/media_publish`, { creation_id: creationId }), "인스타 게시");
+  const { permalink } = await retryNotFound(() => ig("GET", id, { fields: "permalink" }), "인스타 주소 확인");
   return { id, permalink };
+}
+
+// 2207027(code 9007) "Media ID is not available": 컨테이너가 FINISHED 로 보여도 게시 직전엔 아직 준비 안 된 경우가 있다.
+// 이 에러면 게시되지 않은 것이라 잠깐 기다렸다 같은 컨테이너로 다시 게시하면 된다. (12/4 H074, 12/21 H076 인스타 실패 원인)
+async function retryMediaNotReady(fn, label) {
+  for (let i = 1; ; i++) {
+    try {
+      return await fn();
+    } catch (e) {
+      if (e.subcode !== 2207027 || i > 5) throw e;
+      console.log(`  ${label}: 사진이 아직 준비 중이에요. ${i * 10}초 뒤 다시 해요(${i}/5).`);
+      await sleep(i * 10_000);
+    }
+  }
 }
 
 // 4279009: 방금 만든 컨테이너·글을 메타 서버가 아직 못 찾음("does not exist"). 잠깐 기다렸다 다시 하면 된다.

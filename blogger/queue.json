@@ -436,26 +436,38 @@
       "naverUrl": "https://blog.naver.com/stickto_film/224515970216",
       "naverTitle": "겨울에도 시트지 시공해도 될까? 추운 날 싱크대·방문 시트지 시공 전에 알아 둘 것",
       "naverDate": "2026-12-14 18:42",
-      "date": "2026-12-17",
+      "date": "2027-02-03",
       "time": "11:30",
-      "title": "",
-      "file": "",
-      "labels": [],
-      "status": "new",
-      "result": {}
+      "title": "겨울에도 시트지 시공해도 될까? 추운 날 싱크대·방문 시트지 시공 전에 알아 둘 것",
+      "file": "blogger/posts/224515970216.html",
+      "labels": [
+        "싱크대시트지",
+        "방문시트지",
+        "겨울시공",
+        "대구인테리어필름"
+      ],
+      "status": "approved",
+      "result": {},
+      "site": "QA"
     },
     {
       "id": "224515972670",
       "naverUrl": "https://blog.naver.com/stickto_film/224515972670",
       "naverTitle": "붙박이장 시트지 가격, 어떻게 정해질까? 짝 수에 따라 달라지는 붙박이장 시트지 비용",
       "naverDate": "2026-12-16 10:50",
-      "date": "2026-12-19",
+      "date": "2027-02-10",
       "time": "11:30",
-      "title": "",
-      "file": "",
-      "labels": [],
-      "status": "new",
-      "result": {}
+      "title": "붙박이장 시트지 가격, 어떻게 정해질까? 짝 수에 따라 달라지는 붙박이장 시트지 비용",
+      "file": "blogger/posts/224515972670.html",
+      "labels": [
+        "붙박이장시트지",
+        "붙박이장시트지가격",
+        "붙박이장필름",
+        "대구인테리어필름"
+      ],
+      "status": "approved",
+      "result": {},
+      "site": "QA"
     },
     {
       "id": "224515974620",
@@ -480,8 +492,9 @@
       "title": "",
       "file": "",
       "labels": [],
-      "status": "new",
-      "result": {}
+      "status": "skip",
+      "result": {},
+      "note": "2026-12-23 네이버에 같은 제목 글이 이미 있음(224515972670 붙박이장 / 224515974620 전세월세) → 구글엔 안 올림"
     },
     {
       "id": "224521330841",
@@ -493,8 +506,9 @@
       "title": "",
       "file": "",
       "labels": [],
-      "status": "new",
-      "result": {}
+      "status": "skip",
+      "result": {},
+      "note": "2026-12-23 네이버에 같은 제목 글이 이미 있음(224515972670 붙박이장 / 224515974620 전세월세) → 구글엔 안 올림"
     },
     {
       "id": "224515978084",
