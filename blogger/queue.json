@@ -296,8 +296,16 @@
         "대구인테리어필름",
         "경산"
       ],
-      "status": "approved",
-      "result": {},
+      "status": "posted",
+      "result": {
+        "postId": "423621497974522576",
+        "url": "https://stickto-film.blogspot.com/2026/12/blog-post_22.html",
+        "at": "2026-12-23T02:30:01.461Z",
+        "verify": {
+          "ok": true,
+          "at": "2026-12-23T02:30:01.689Z"
+        }
+      },
       "site": "H020"
     },
     {
