@@ -324,8 +324,16 @@
         "대구인테리어필름",
         "율하"
       ],
-      "status": "approved",
-      "result": {},
+      "status": "posted",
+      "result": {
+        "postId": "8928937915269925751",
+        "url": "https://stickto-film.blogspot.com/2026/12/blog-post_29.html",
+        "at": "2026-12-30T02:30:01.280Z",
+        "verify": {
+          "ok": true,
+          "at": "2026-12-30T02:30:01.400Z"
+        }
+      },
       "site": "H200"
     },
     {
